@@ -1,1 +1,1 @@
-Welcome to the dodireis wiki!
+Access the right pages -->
